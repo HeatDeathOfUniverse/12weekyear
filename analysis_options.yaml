@@ -1,0 +1,23 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Core Flutter rules
+    - prefer_const_constructors
+    - prefer_const_declarations
+    - avoid_print
+
+    # Style rules
+    - prefer_relative_imports
+    - sort_constructors_first
+    - sort_pub_dependencies
+    - sort_child_properties_last
+
+    # Code quality
+    - avoid_empty_else
+    - avoid_print
+    - unnecessary_brace_in_string_interps
+    - unnecessary_const
+    - unnecessary_new
+    - prefer_final_in_for_each
+    - prefer_final_locals
